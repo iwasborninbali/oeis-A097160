@@ -3,7 +3,7 @@
 <!-- oeis-status:begin -->
 **OEIS status** (lab registry, 15 Nov 2026):
 
-- [A097160](https://oeis.org/A097160), a(7)-a(12) of the greatest prime with exactly n consecutive quadratic residues: **approved** (2026-11-15: approved and live (revision #39, Sun Nov 15 2026): %S ...,4481,9857,25793,60961,132113,324673; %E a(7)-a(8) reinstated (proved) and a(9)-a(12) from Aleksei Kudriashov; repository link kept). Certificate: complete.
+- [A097160](https://oeis.org/A097160), a(7)-a(12) of the greatest prime with exactly n consecutive quadratic residues: **approved** (2026-11-15: repository tagged oeis-approved-2026-11-15; Zenodo version 1.2 doi:10.5281/zenodo.24246857 (concept 10.5281/zenodo.24139688)). Certificate: complete.
 
 Rules and the full registry: [athanor-oeis](https://github.com/iwasborninbali/athanor-oeis/blob/main/REGISTRY.md).
 <!-- oeis-status:end -->
