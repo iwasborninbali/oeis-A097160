@@ -1,7 +1,7 @@
 # OEIS A097160: certified terms a(7)–a(12)
 
 <!-- oeis-status:begin -->
-**OEIS status** (lab registry, 29 Nov 2026):
+**OEIS status** (lab registry, 30 Nov 2026):
 
 - [A097160](https://oeis.org/A097160), a(7)-a(12) of the greatest prime with exactly n consecutive quadratic residues: **approved** (2026-11-15: repository tagged oeis-approved-2026-11-15; Zenodo version 1.2 doi:10.5281/zenodo.24246857 (concept 10.5281/zenodo.24139688)). Certificate: complete.
 
